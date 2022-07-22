@@ -23,4 +23,6 @@ Infernal Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/atomicstr
 * 8x health
 * 8x XP drop
 
+# Customization
 
+Nearly every facet of Eldritch Mobs is customizable and configurable. For example, you can easily change the # of abilities, health multiplier, and xp multiplier of each category in the configuration settings. Not only that, you are also able to add new abilities to your game and tweak existing ones. For more information on how to customize your game, refer to one of the pages under Customization in the sidebar. 
