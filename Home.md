@@ -10,4 +10,17 @@ Infernal Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/atomicstr
 
 **Elite:**
 * 2-4 abilities 
+* 4x health
+* 4x XP drop
+
+**Ultra:**
+* 5-8 abilities 
+* 6x health
+* 6x XP drop
+
+**Eldritch:**
+* 9-12 abilities 
+* 8x health
+* 8x XP drop
+
 
