@@ -50,5 +50,9 @@ Finally, it's time for us to set the command that will summon an anvil over a mo
   "command": "execute at {target} run setblock ~ ~10 ~ anvil replace"
 }
 ```
+Now we have our very own custom ability! But how do we add it to our game? The process isn't actually that complicated. All we need to do is go to the datapacks folder of our Minecraft world and create a new data pack. In our new data pack, we'll want to place our `crusher.json` file in `data/eldritch_mobs/ability`.
+
+
+
 ---
 
