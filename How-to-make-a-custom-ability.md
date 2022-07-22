@@ -15,3 +15,14 @@ Next, we'll want to set the type and subtype of our ability. We can select `ACTI
   "subtype": "OFFENSIVE"
 }
 ```
+
+Now we need to select which activation type we want our ability to use. Since we have an active ability that will be summoning an anvil over a target, we'll be using `"hasTarget"` as our activation type. 
+
+```
+{
+  "name": "Crusher",
+  "type": "ACTIVE",
+  "subtype": "OFFENSIVE",
+  "activationType": "hasTarget"
+}
+```
