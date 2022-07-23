@@ -9,5 +9,16 @@ To do you, we'll have to create a new JSON file in `/data/eldritch_mobs/ability_
 
 ```
 
+Now to blacklist creepers from using this ability. To do this, we'll want to set the value of `entities` to a JSON array with `minecraft:creeper` inside it. 
 
+
+```
+{
+ "name": "cloaked",
+ "entities": ["minecraft:creeper"] 
+}
+
+```
+
+Now just add `cloaked.json` to `/data/eldritch_mobs/ability_blacklist` and creepers should no longer spawn with the Cloaked ability! 
 
