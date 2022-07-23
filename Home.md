@@ -60,3 +60,7 @@ A light block crafted using a sea lantern, gold ingots, and emeralds that preven
 ## Customization
 
 Nearly every facet of Eldritch Mobs is customizable and configurable. For example, in the configuration settings, you can easily change the # of abilities, health multiplier, and XP multiplier of each category. Not only that, but you can also add new abilities to your game and tweak existing ones using datapacks. For more information on how to customize your game, refer to one of the pages in the sidebar. 
+
+## Helpful Links
+* [Data Pack - Minecraft Wiki](https://minecraft.fandom.com/wiki/Data_pack)
+* [Creating a data pack - Minecraft Wiki](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack)
