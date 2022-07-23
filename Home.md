@@ -4,6 +4,8 @@ Eldritch Mobs is a Minecraft mod developed for Fabric as a port of Infernal Mobs
 
 If you have any questions or suggestions, feel free to join my discord server: https://discord.gg/NYmrsnQu27
 
+![](https://raw.githubusercontent.com/Jab125/Jab125/main/imgs/requiredClothConfig.png)
+
 ## Mob Categories 
 
 **Elite:**
