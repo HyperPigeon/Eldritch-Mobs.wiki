@@ -4,7 +4,7 @@ To do you, we'll have to create a new JSON file in `/data/eldritch_mobs/ability_
 
 ```
 {
- "name": "cloaked"
+ "name": "Cloaked"
 }
 
 ```
@@ -14,7 +14,7 @@ Now to blacklist creepers from using this ability. To do this, we'll want to set
 
 ```
 {
- "name": "cloaked",
+ "name": "Cloaked",
  "entities": ["minecraft:creeper"] 
 }
 
