@@ -1,0 +1,1 @@
+# Adding an entity type to the group of allowed entities
