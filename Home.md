@@ -2,8 +2,6 @@
 
 Eldritch Mobs is a Minecraft mod developed for Fabric as a port of Infernal Mobs. This mod randomly imbues mobs in your world with powerful abilities that make them more challenging to fight. 
 
-Eldritch Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/eldritch-mobs
-
 If you have any questions or suggestions, feel free to join my discord server: https://discord.gg/NYmrsnQu27
 
 ## Mob Categories 
