@@ -85,4 +85,9 @@ Here's a description of every key in Custom Ability JSON Format:
   * target selectors:
     * `{self}`: used when you want the ability to execute at the ability's owner
     * `{target}`: used when you want the ability to execute at the entity that was just damaged
+* `tick`: activates every tick the mob w/ the ability is alive
+  * target selectors:
+    * `{self}`: used when you want the ability to execute at the ability's owner
+
+`command`, string: command that will execute when the ability is activated, can use above target selectors in lieu of usual target selectors for greater precision.  
 
