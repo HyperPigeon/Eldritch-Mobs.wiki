@@ -52,7 +52,37 @@ Finally, it's time for us to set the command that will summon an anvil over a mo
 ```
 Now we have our very own custom ability! But how do we add it to our game? The process isn't actually that complicated. All we need to do is go to the datapacks folder of our Minecraft world and create a new data pack. In our new data pack, we'll want to place our `crusher.json` file in `data/eldritch_mobs/ability`.
 
-
-
 ---
+
+Here's a description of every key in Custom Ability JSON Format:
+
+`name`, string: Name of the ability.
+
+`type`, AbilityType: Primary type of an ability, there are two different types -
+* `ACTIVE`: typically used when the ability has a target and/or a cooldown
+* `PASSIVE`: when the ability is applied to the entity whenever they attack, take damage, give damage, die, and tick.
+
+`subType`, AbilitySubType: Secondary type of the ability, can either be `OFFENSIVE` or `DEFENSIVE`
+
+`activationType`, string: Determines when the ability will be used. There are six accepted values -
+* `hasTarget`: activates when mob w/ the ability has a specific target and the ability is off cooldown
+ * target selectors:
+   * `{target}`: used when you want the ability execute at the target
+   * `{self}`: used when you want the ability to execute at the ability's owner
+* `onAttack`: activates when mob w/ the ability attacks an entity
+ * target selectors:
+   * `{target}`: used when you want the ability to execute at the mob being attacked
+   * `{self}`: used when you want the ability to execute at the ability's owner
+* `onDamage`: activates when mob w/ the ability is damaged
+ * target selectors:
+   * `{self}`: used when you want the ability to execute at the ability's owner
+   * `{attacker}`: used when you want the ability to execute at the attacker
+* `onDamageToTarget`: activates when mob w/ the ability damages another entity
+ * target selectors:
+   * `{self}`: used when you want the ability to execute at the ability's owner
+   * `{target}`: used when you want the ability to execute at the entity that was just damaged
+* `onDeath`: activates when mob w/ the ability dies
+ * target selectors:
+   * `{self}`: used when you want the ability to execute at the ability's owner
+   * `{target}`: used when you want the ability to execute at the entity that was just damaged
 
