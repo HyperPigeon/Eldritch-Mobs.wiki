@@ -6,6 +6,8 @@ Eldritch Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/eldritch-
 
 Infernal Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/atomicstrykers-infernal-mobs
 
+If you have any questions or suggestions, feel free to join my discord server: https://discord.gg/NYmrsnQu27
+
 ## Mob Categories 
 
 **Elite:**
