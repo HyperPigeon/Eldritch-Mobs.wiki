@@ -55,7 +55,7 @@ Infernal Mobs Curseforge: https://www.curseforge.com/minecraft/mc-mods/atomicstr
 
 A light block crafted using a sea lantern, gold ingots, and emeralds that prevents buffed mobs from spawning in a chunk. 
 
-![](https://media.forgecdn.net/attachments/thumbnails/329/401/310/172/2020-12-24_11.png)
+![Crafting Recipe](https://media.forgecdn.net/attachments/thumbnails/329/401/310/172/2020-12-24_11.png)
 
 ## Customization
 
