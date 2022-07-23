@@ -66,23 +66,23 @@ Here's a description of every key in Custom Ability JSON Format:
 
 `activationType`, string: Determines when the ability will be used. There are six accepted values -
 * `hasTarget`: activates when mob w/ the ability has a specific target and the ability is off cooldown
- * target selectors:
-   * `{target}`: used when you want the ability execute at the target
-   * `{self}`: used when you want the ability to execute at the ability's owner
+  * target selectors:
+    * `{target}`: used when you want the ability execute at the target
+    * `{self}`: used when you want the ability to execute at the ability's owner
 * `onAttack`: activates when mob w/ the ability attacks an entity
- * target selectors:
-   * `{target}`: used when you want the ability to execute at the mob being attacked
-   * `{self}`: used when you want the ability to execute at the ability's owner
+  * target selectors:
+    * `{target}`: used when you want the ability to execute at the mob being attacked
+    * `{self}`: used when you want the ability to execute at the ability's owner
 * `onDamage`: activates when mob w/ the ability is damaged
- * target selectors:
-   * `{self}`: used when you want the ability to execute at the ability's owner
-   * `{attacker}`: used when you want the ability to execute at the attacker
+  * target selectors:
+    * `{self}`: used when you want the ability to execute at the ability's owner
+    * `{attacker}`: used when you want the ability to execute at the attacker
 * `onDamageToTarget`: activates when mob w/ the ability damages another entity
- * target selectors:
-   * `{self}`: used when you want the ability to execute at the ability's owner
-   * `{target}`: used when you want the ability to execute at the entity that was just damaged
+  * target selectors:
+    * `{self}`: used when you want the ability to execute at the ability's owner
+    * `{target}`: used when you want the ability to execute at the entity that was just damaged
 * `onDeath`: activates when mob w/ the ability dies
- * target selectors:
-   * `{self}`: used when you want the ability to execute at the ability's owner
-   * `{target}`: used when you want the ability to execute at the entity that was just damaged
+  * target selectors:
+    * `{self}`: used when you want the ability to execute at the ability's owner
+    * `{target}`: used when you want the ability to execute at the entity that was just damaged
 
