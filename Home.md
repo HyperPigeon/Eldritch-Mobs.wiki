@@ -57,6 +57,10 @@ A light block crafted using a sea lantern, gold ingots, and emeralds that preven
 
 ![Crafting Recipe](https://media.forgecdn.net/attachments/thumbnails/329/401/310/172/2020-12-24_11.png)
 
+
+
+
+
 ## Customization
 
 Nearly every facet of Eldritch Mobs is customizable and configurable. For example, in the configuration settings, you can easily change the # of abilities, health multiplier, and XP multiplier of each category. Not only that, but you can also add new abilities to your game and tweak existing ones using datapacks. For more information on how to customize your game, refer to one of the pages in the sidebar. 
