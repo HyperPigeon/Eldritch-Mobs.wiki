@@ -53,7 +53,7 @@ If you have any questions or suggestions, feel free to join my discord server: h
 
 A light block crafted using a sea lantern, gold ingots, and emeralds that prevents buffed mobs from spawning in a chunk. 
 
-![Crafting Recipe](https://i.imgur.com/QlRcR59.png)
+![Crafting Recipe](https://i.imgur.com/ZLY2mLn.png)
 
 ## Customization
 
