@@ -51,7 +51,7 @@ If you have any questions or suggestions, feel free to join my discord server: h
 
 ## Soothing Lantern
 
-A light block crafted using a sea lantern, gold ingots, and emeralds that prevents buffed mobs from spawning in a chunk. 
+A light block crafted using a sea lantern, gold ingots, and emeralds that prevents buffed mobs from spawning in a chunk when activated with redstone. 
 
 ![Crafting Recipe](https://i.imgur.com/ZLY2mLn.png)
 
