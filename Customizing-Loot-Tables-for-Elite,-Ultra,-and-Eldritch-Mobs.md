@@ -1,4 +1,4 @@
-To create your own custom loot tables for Elite, Ultra, and Eldritch Mobs, you'll have to create a JSON file named `elite_loot.json`, `ultra_loot.json`, or `eldritch_loot.json` respectively in `/data/eldritch_mobs/loot_tables/entity/`. 
+To create your own custom loot tables for Elite, Ultra, and Eldritch Mobs, you'll have to create a JSON file named `elite_loot.json`, `ultra_loot.json`, or `eldritch_loot.json` respectively in `/data/eldritch_mobs/loot_tables/entities/`. 
 
 
 Helpful Links:
