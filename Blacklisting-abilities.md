@@ -1,6 +1,6 @@
 In some cases, you might want to prevent certain mobs from being spawned with specific abilities. For example, you might not Creepers to spawn with the 'Cloaked' ability that renders them invisible. 
 
-To do you, we'll have to create a new JSON file in `/data/eldritch_mobs/ability_blacklist` named after the ability that we want to blacklist certain mobs from being able to acquire. For the purposes of this tutorial, we'll be calling our file `cloaked.json`. After doing this, we'll want to set our `name` property to `"cloaked"`. 
+To do you, we'll have to create a new JSON file in `<your datapack folder>/data/eldritch_mobs/ability_blacklist` named after the ability that we want to blacklist certain mobs from being able to acquire. For the purposes of this tutorial, we'll be calling our file `cloaked.json`. After doing this, we'll want to set our `name` property to `"cloaked"`. 
 
 ```
 {
