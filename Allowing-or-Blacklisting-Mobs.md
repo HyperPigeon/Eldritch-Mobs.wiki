@@ -58,7 +58,7 @@ You can copy the default version of `allowed.json` below and add your desired en
 ```
 ## Adding an entity type to the group of blacklisted entities
 
-If you want to prevent a specific entity type from becoming an Elite/Ultra/Eldritch mob, we'll need to overwrite `blacklist.json` in `/data/eldritch_mobs/tags/entity_types/blacklist.json`.
+If you want to prevent a specific entity type from becoming an Elite/Ultra/Eldritch mob, we'll need to overwrite `blacklist.json` in `<your datapack folder>/data/eldritch_mobs/tags/entity_types/blacklist.json`.
 
 You can copy the default version of `blacklist.json` below and add your undesired entity types to the list of values. 
 
