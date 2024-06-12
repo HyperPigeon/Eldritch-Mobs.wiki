@@ -1,6 +1,6 @@
 ## Adding an entity type to the group of allowed entities
 
-Not all mobs are buffable by default. In order for it to be possible for a mob to become Elite/Ultra/Eldritch, we'll need to overwrite `allowed.json` in `/data/eldritch_mobs/tags/entity_types/allowed.json`
+Not all mobs are buffable by default. In order for it to be possible for a mob to become Elite/Ultra/Eldritch, we'll need to overwrite `allowed.json` in `<your datapack folder>/data/eldritch_mobs/tags/entity_types/allowed.json`
 
 You can copy the default version of `allowed.json` below and add your desired entity types to the list of values. 
 
